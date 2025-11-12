@@ -77,11 +77,17 @@ COVID-19/
 
 
 🧑‍💻 Developed By
+
 👨‍💻 Subham Mohapatra
+
 B.Tech in Computer Science | Rajdhani Engineering College
+
 💼 Fullstack Developer 
+
 📧 Email: mohapatrasubhamkumar2@gmail.com
+
 🔗 GitHub: SubhamMohapatra1509
+
 🌐 Live Demo: covid19bysubham.netlify.app
 
 🏁 License
