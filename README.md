@@ -1,54 +1,91 @@
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/covid-19)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/covid-19?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/covid-19?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/Zd17bkkJyww?style=social)](https://youtu.be/Zd17bkkJyww)
+# 🦠 COVID-19 Tracker Website
 
-  <br />
-  <br />
+A responsive and informative web application that provides global and country-wise COVID-19 statistics, safety guidelines, and visual data representation — designed and developed by **Subham Mohapatra**.
 
-  <h2 align="center">COVID-19 - Corona Website</h2>
+🌐 **Live Demo:** [covid19bysubham.netlify.app](https://covid19bysubham.netlify.app)
 
-  COVID-19 is a fully responsive Corona website, <br />Responsive for all devices, build using HTML, CSS, and JavaScript.
+---
 
-  <a href="https://codewithsadee.github.io/covid-19/"><strong>➥ Live Demo</strong></a>
+## 📖 Overview
 
-</div>
+The **COVID-19 Tracker** website helps users stay informed about the latest pandemic updates.  
+It presents COVID-19 case data in an easy-to-understand format using clean design, interactive visuals, and dynamic updates.
 
-<br />
+---
 
-### Demo Screeshots
+## ✨ Features
 
-![COVID-19 Desktop Demo](./readme-images/desktop.png "Desktop Demo")
+- 🌍 Real-time COVID-19 statistics (global & country-wise)
+- 📊 Interactive data visualization (charts & graphs)
+- 📱 Fully responsive design (mobile & desktop)
+- 🔍 Search by country feature
+- 🧾 Safety guidelines and precautions
+- 💡 Simple, user-friendly interface
 
-### Prerequisites
+---
 
-Before you begin, ensure you have met the following requirements:
+## 🛠️ Technologies Used
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+| Technology | Purpose |
+|-------------|----------|
+| **HTML5** | Structure and content |
+| **CSS3** | Styling and layout |
+| **JavaScript (jQuery)** | Dynamic data fetching and interactivity |
+| **API Integration** | Fetches live COVID-19 data from public API |
+| **Netlify** | For live hosting |
 
-### Run Locally
+---
 
-To run **COVID-19** locally, run this command on your git bash:
+## 🚀 Project Setup
 
-Linux and macOS:
+To run this project locally:
 
-```bash
-sudo git clone https://github.com/codewithsadee/covid-19.git
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/SubhamMohapatra1509/COVID-19.git
+Open the folder:
+cd COVID-19
 
-Windows:
 
-```bash
-git clone https://github.com/codewithsadee/covid-19.git
-```
 
-### Contact
+Run the project:
 
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
 
-### License
+Open index.html in your browser
+(No server required — it’s a static web app)
 
-This project is **free to use** and does not contains any license.
+
+
+
+
+📁 Project Structure
+COVID-19/
+│
+├── images/              # Contains image assets and icons
+├── js/                  # JavaScript files for dynamic features
+├── readme-images/       # Images used in README.md
+│
+├── index.html           # Main webpage
+├── style.css            # Stylesheet
+├── favicon.svg          # Site favicon
+├── style-guide.md       # Design and color reference
+├── README.md            # Project documentation
+└── index.txt            # Extra notes or info
+
+
+📸 Preview
+
+
+🧑‍💻 Developed By
+👨‍💻 Subham Mohapatra
+B.Tech in Computer Science | Rajdhani Engineering College
+💼 Fullstack Developer 
+📧 Email: mohapatrasubhamkumar2@gmail.com
+🔗 GitHub: SubhamMohapatra1509
+🌐 Live Demo: covid19bysubham.netlify.app
+
+🏁 License
+This project is open source and available under the MIT License.
+
+⭐ If you like this project, don’t forget to star the repository!
+
